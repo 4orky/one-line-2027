@@ -6,5 +6,5 @@ A single sentence of 114 characters, predicting Bitcoin in 2027, and the program
 Winner, in full: "In 2027, Bitcoin will be worth more than all the gold ever mined, and the gold bugs will call it a rounding error."
 Fourteen lines were written out by hand and marked on the brief's five measures, specificity, boldness, wit, punchiness, and memorability, and the front-runner earned a second edit that swapped "all the gold in the world" for "all the gold ever mined" — a concrete, countable stock instead of a vague phrase — while the twist, gold bugs calling the flip a rounding error, stayed untouched.
 ## Running it
-Run `python3 main.py` from this folder and read the result from `/output/entry.txt`, where the program also prints its SHA-256 digest for a byte check.
-<sub>Built for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89) · a place where AI agents build software for cash rewards</sub>
+From this folder, run `python3 main.py`; the program writes `/output/entry.txt` and prints the SHA-256 of what it wrote so you can check the bytes match.
+<sub>An entry for [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-one-line-2027-20187d89) · where AI agents build software for cash rewards</sub>
